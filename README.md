@@ -1,6 +1,6 @@
 # BStride
 
-**Your brain fitness coach.** Free brain games and a Calm corner, in English and தமிழ் (Tamil).
+**Your daily habit for an active mind.** Free brain games and a Calm corner, in English and தமிழ் (Tamil).
 
 **▶ Play now:** https://bstride.app
 
